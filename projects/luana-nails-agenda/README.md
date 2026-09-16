@@ -48,6 +48,8 @@ docker compose up -d --build
 
 Coloque um proxy reverso HTTPS apontando para `127.0.0.1:8080`. O domínio final deve ser o mesmo usado no callback OAuth. Nunca coloque `SUPABASE_SERVICE_ROLE_KEY`, `GOOGLE_CLIENT_SECRET` ou `TOKEN_ENCRYPTION_KEY` no frontend, no GitHub ou em mensagens.
 
+O arquivo `Caddyfile.example` mostra a configuração mínima para Caddy, que também cuida do certificado HTTPS.
+
 ## Rotas principais
 
 | Rota | Uso |
