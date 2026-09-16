@@ -1,0 +1,14 @@
+{
+  "name": "luana-nails-agenda",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agenda própria da Luana Nails com Supabase e Google Calendar.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "check": "node --check server/index.mjs"
+  }
+}

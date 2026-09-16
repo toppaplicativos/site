@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf5ef">
+    <meta name="description" content="Agende seu horário na Luana Nails.">
+    <title>Agende na Luana Nails</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Luana Nails, início">
+          <img id="brandLogo" src="https://luana-nails-links.cybertoppworld.chatgpt.site/assets/logo-luana-nails.png" alt="Luana Nails">
+          <span class="brand-copy"><strong>LUANA NAILS</strong><small>NAIL DESIGNER &amp; EDUCADORA</small></span>
+        </a>
+        <a class="icon-button" href="https://www.instagram.com/luananunesnails/" target="_blank" rel="noreferrer" aria-label="Abrir Instagram da Luana Nails">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.6" r="1.1" fill="currentColor"/></svg>
+        </a>
+      </header>
+
+      <main>
+        <section class="hero section-pad">
+          <div class="hero-copy">
+            <p class="eyebrow">ATENDIMENTO PERSONALIZADO</p>
+            <h1>Seu próximo resultado começa com um horário reservado.</h1>
+            <p class="hero-text">Escolha o procedimento, veja os horários realmente livres e confirme seu atendimento em poucos passos.</p>
+            <a class="button button-dark" href="#agendamento">Encontrar meu horário <span aria-hidden="true">↘</span></a>
+            <div class="hero-note"><span class="dot"></span><span>Agenda atualizada em tempo real</span></div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-image-wrap">
+              <img id="heroImage" src="https://luana-nails-links.cybertoppworld.chatgpt.site/assets/servico-natural.jpeg" alt="Resultado de unhas naturais com acabamento brilhante">
+            </div>
+            <div class="hero-badge"><span>LUANA NAILS</span><strong>BELEZA NOS DETALHES</strong></div>
+            <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+          </div>
+        </section>
+
+        <section class="booking-section section-pad" id="agendamento">
+          <div class="section-heading">
+            <div><p class="eyebrow">RESERVE SEU MOMENTO</p><h2>Agendamento</h2></div>
+            <span class="step-label" id="stepLabel">1 de 3</span>
+          </div>
+
+          <div class="booking-card">
+            <div class="step-panel" data-step="service">
+              <div class="panel-title"><span class="step-number">01</span><div><h3>Qual serviço você deseja?</h3><p>Escolha o procedimento para vermos a duração correta.</p></div></div>
+              <div class="service-list" id="serviceList"><div class="loading-line"></div><div class="loading-line short"></div></div>
+            </div>
+
+            <div class="step-panel" data-step="date">
+              <div class="panel-title"><span class="step-number">02</span><div><h3>Escolha uma data</h3><p>Os horários exibidos já consideram a duração do serviço.</p></div></div>
+              <div class="date-strip" id="dateStrip" aria-label="Datas disponíveis"></div>
+              <div class="availability-status" id="availabilityStatus" role="status"></div>
+              <div class="slot-grid" id="slotGrid"></div>
+            </div>
+
+            <div class="step-panel form-panel" data-step="form">
+              <div class="panel-title"><span class="step-number">03</span><div><h3>Confirme seus dados</h3><p>Usaremos essas informações apenas para organizar seu atendimento.</p></div></div>
+              <div class="selected-summary" id="selectedSummary"></div>
+              <form id="bookingForm" novalidate>
+                <div class="form-grid">
+                  <label>Nome completo<input name="client_name" autocomplete="name" placeholder="Como podemos chamar você?" required></label>
+                  <label>WhatsApp<input name="client_phone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></label>
+                </div>
+                <label>Email <span class="optional">opcional</span><input name="client_email" type="email" autocomplete="email" placeholder="voce@email.com"></label>
+                <label>Observação <span class="optional">opcional</span><textarea name="note" rows="3" placeholder="Conte se haverá decoração, unha quebrada ou outro detalhe importante."></textarea></label>
+                <p class="form-message" id="formMessage" role="alert"></p>
+                <button class="button button-gold button-full" type="submit" id="submitButton">Confirmar agendamento <span aria-hidden="true">→</span></button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <section class="results-section section-pad">
+          <div class="section-heading"><div><p class="eyebrow">ACABAMENTO QUE FALA POR SI</p><h2>Detalhes vistos de perto</h2></div></div>
+          <div class="result-grid">
+            <figure class="result-card result-large"><img src="https://luana-nails-links.cybertoppworld.chatgpt.site/assets/servico-molde-f1.jpeg" alt="Alongamento em molde F1 com acabamento natural"><figcaption><span>01</span><strong>Estrutura leve</strong></figcaption></figure>
+            <figure class="result-card"><img src="https://luana-nails-links.cybertoppworld.chatgpt.site/assets/servico-nail-art.jpeg" alt="Nail art delicada em unhas claras"><figcaption><span>02</span><strong>Detalhes delicados</strong></figcaption></figure>
+            <figure class="result-card result-tall"><img src="https://luana-nails-links.cybertoppworld.chatgpt.site/assets/servico-natural.jpeg" alt="Unhas naturais com brilho"><figcaption><span>03</span><strong>Naturalidade</strong></figcaption></figure>
+          </div>
+        </section>
+
+        <section class="info-section section-pad">
+          <div class="info-card"><span class="line-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 2v4M16 2v4M3 9h18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 13h3M8 17h5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><div><strong>Horários vivos</strong><p>A disponibilidade é consultada no calendário antes da confirmação.</p></div></div>
+          <div class="info-card"><span class="line-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-4.6 7-10.5A7 7 0 0 0 5 10.5C5 16.4 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10.5" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><div><strong>Atendimento acolhedor</strong><p>Um momento pensado para você sair se sentindo ainda mais bonita.</p></div></div>
+        </section>
+      </main>
+
+      <footer class="footer section-pad"><span>© Luana Nails</span><a href="https://www.instagram.com/luananunesnails/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a></footer>
+    </div>
+
+    <div class="modal-backdrop" id="successModal" hidden>
+      <div class="success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+        <button class="modal-close" id="closeSuccess" type="button" aria-label="Fechar">×</button>
+        <div class="success-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></div>
+        <p class="eyebrow">TUDO CERTO</p><h2 id="successTitle">Horário confirmado</h2><p id="successText">Seu atendimento foi reservado.</p>
+        <a class="button button-dark button-full" id="whatsappButton" href="#" target="_blank" rel="noreferrer" hidden>Continuar pelo WhatsApp <span aria-hidden="true">→</span></a>
+        <button class="text-button" id="newBooking" type="button">Fazer outro agendamento</button>
+      </div>
+    </div>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

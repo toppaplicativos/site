@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf5ef">
+    <title>Painel · Luana Nails</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/admin.css">
+  </head>
+  <body>
+    <div class="admin-shell section-pad">
+      <header class="admin-topbar">
+        <a class="brand" href="/">
+          <img src="https://luana-nails-links.cybertoppworld.chatgpt.site/assets/logo-luana-nails.png" alt="Luana Nails">
+          <span class="brand-copy"><strong>LUANA NAILS</strong><small>PAINEL DE GESTÃO</small></span>
+        </a>
+        <button class="text-button" id="logoutButton" type="button" hidden>Sair</button>
+      </header>
+
+      <main>
+        <section class="admin-login" id="loginView">
+          <p class="eyebrow">ÁREA RESTRITA</p>
+          <h1>Controle sua agenda com leveza.</h1>
+          <p class="admin-lead">Entre com o email administrativo para atualizar serviços, horários e acompanhar os próximos atendimentos.</p>
+          <form id="loginForm" class="admin-form">
+            <label>Email<input name="email" type="email" autocomplete="email" required placeholder="seu@email.com"></label>
+            <label>Senha<input name="password" type="password" autocomplete="current-password" required placeholder="Sua senha do Supabase Auth"></label>
+            <p id="loginMessage" class="form-message" role="alert"></p>
+            <button class="button button-dark button-full" type="submit" id="loginButton">Entrar no painel <span aria-hidden="true">→</span></button>
+          </form>
+        </section>
+
+        <section class="admin-dashboard" id="dashboardView" hidden>
+          <div class="admin-heading"><div><p class="eyebrow">VISÃO GERAL</p><h1>Agenda da Luana</h1></div><a class="button button-gold" href="/" target="_blank" rel="noreferrer">Ver página pública <span aria-hidden="true">↗</span></a></div>
+          <div class="dashboard-grid">
+            <article class="admin-card calendar-card"><div><p class="eyebrow">CALENDÁRIO</p><h2 id="calendarTitle">Verificando conexão…</h2><p id="calendarDescription">A disponibilidade real depende desta conexão.</p></div><button class="button button-dark" id="connectCalendar" type="button">Conectar Google Calendar <span aria-hidden="true">→</span></button></article>
+            <article class="admin-card stat-card"><span class="stat-label">PRÓXIMOS 30 DIAS</span><strong id="bookingCount">—</strong><span>agendamentos ativos</span></article>
+          </div>
+
+          <section class="admin-card table-card"><div class="card-heading"><div><p class="eyebrow">ATENDIMENTOS</p><h2>Próximos horários</h2></div><button class="text-button" id="refreshButton" type="button">Atualizar</button></div><div class="table-scroll"><table><thead><tr><th>Data</th><th>Cliente</th><th>Serviço</th><th>Status</th><th></th></tr></thead><tbody id="bookingTable"><tr><td colspan="5">Carregando…</td></tr></tbody></table></div></section>
+
+          <section class="admin-card"><div class="card-heading"><div><p class="eyebrow">CATÁLOGO</p><h2>Serviços e preços</h2></div></div><div class="service-admin-list" id="serviceAdminList"></div></section>
+
+          <section class="admin-card"><div class="card-heading"><div><p class="eyebrow">ROTINA</p><h2>Horários de atendimento</h2></div></div><div class="hours-admin-list" id="hoursAdminList"></div></section>
+          <p class="admin-feedback" id="adminFeedback" role="status"></p>
+        </section>
+      </main>
+    </div>
+    <script src="/admin.js" defer></script>
+  </body>
+</html>
